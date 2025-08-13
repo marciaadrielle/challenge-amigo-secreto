@@ -1,10 +1,10 @@
 :root {
-    --color-primary: #4B69FD;
-    --color-secondary: #FFF9EB;
-    --color-tertiary: #C4C4C4;
-    --color-button: #fe652b;
-    --color-button-hover: #e55720;
-    --color-text: #444444;
+    --color-primary: #4d0fb7;
+    --color-secondary: #ffe6f4;
+    --color-tertiary: #4d0fb7;
+    --color-button: #4d0fb7;
+    --color-button-hover: #8d007c;
+    --color-text:#f7f7f7;
     --color-white: #FFFFFF;
 }
 
@@ -122,7 +122,7 @@ button {
 }
 
 .button-add:hover {
-    background-color: #a1a1a1;
+    background-color: #8d007c;
 }
 
 /* Listas */
